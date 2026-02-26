@@ -1,0 +1,5 @@
+{
+  "name": "DX Signal Dashboard",
+  "description": "A modern, interactive dashboard for reporting and analyzing developer experience feedback and signals.",
+  "requestFramePermissions": []
+}
